@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 18:31",
+  "date": "2026-12-23 23:17",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -50,6 +50,14 @@
       "id": "c2economie"
     },
     {
+      "chemin": "mods/cobblemon2-faille-2.0.0.jar",
+      "sha256": "e40f26158c1f5834f88339321d4963a0fe8f7185d05baf70688f52b7fb95722a",
+      "taille": 160844,
+      "adresse": "fichiers/e40f26158c1f-cobblemon2-faille-2.0.0.jar",
+      "remplace": [],
+      "id": "c2faille"
+    },
+    {
       "chemin": "mods/cobblemon2-guildes-2.0.0.jar",
       "sha256": "762838a416421aa2edeab855c76b3997a7b08843cdb11c139697bcc24892b0ce",
       "taille": 410325,
@@ -75,9 +83,9 @@
     },
     {
       "chemin": "mods/cobblemon2-photo-2.0.0.jar",
-      "sha256": "497f0be078c5541c32b08bac807284912f85007831a16ff3da5f851cd507736e",
-      "taille": 249464,
-      "adresse": "fichiers/497f0be078c5-cobblemon2-photo-2.0.0.jar",
+      "sha256": "d83f1b5b97023dcc522cf0c9aa8059698f996313df2d801b60180b7c0b403982",
+      "taille": 249531,
+      "adresse": "fichiers/d83f1b5b9702-cobblemon2-photo-2.0.0.jar",
       "remplace": [],
       "id": "c2photo"
     },
@@ -91,9 +99,9 @@
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "9325d05a4f4f587b5d2c16b8734c30522c62f567647b0b0285109567dd5a34b9",
-      "taille": 3085592,
-      "adresse": "fichiers/9325d05a4f4f-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "3bcc000e8387ede11a00e808ceb051037eb44065381c450d3fe25fe1887164c7",
+      "taille": 3085616,
+      "adresse": "fichiers/3bcc000e8387-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     }
