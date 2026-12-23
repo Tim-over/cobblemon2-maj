@@ -1,0 +1,10 @@
+
+# The default difficulty selected for newly created worlds.
+defaultDifficulty = "NORMAL"
+
+# Resource pack IDs to have enabled by default on the first run.
+defaultResourcePacks = [ "vanilla","fabric","cobbreeding:pasturefix","highlight:highlight_extended","betterbeds:fancyconnectedbeds","cobbreeding:coloredeggs","file/Comforts Modernized - V1.1.zip","file/Cobblemon Classic Grass Pack v1.0 MC1.21.1.zip","file/Cobblemon 3D Poké Rods 1.0.zip","file/Cobblemon Interface v1.6.0.zip","file/Cobblemon Interface Modded v1.9.4.zip","cobblemon:gyaradosjump","cobblemon:uniqueshinyforms","mega_showdown:gyaradosjumpingmega","cobblemon:regionbiasforms","mega_showdown:regionbiasmsd","file/Fully Hisuian Starters 1.1.1.zip","file/COBBLEVERSE-CCC.zip","file/CurseForge RP.zip","file/Icon Fresh 0.4.zip","file/E19 Cobblemon Minimap Icons.zip","file/COBBLEVERSE RCTmod RP.zip","file/COBBLEVERSE RP [CF].zip","file/CobbleTCG_ResourcePack1.zip","file/CobbleTCG_ResourcePack2.zip","file/CobbleTCG_ResourcePack3.zip","file/CobbleTCG_ResourcePack4.zip","file/CobbleTCG_ResourcePack5.zip","file/CobbleTCG_ResourcePack6.zip" ]
+
+# Set to true if the difficulty for new world's should be locked to the specific default. This cannot be unlocked by players without external tools! Probably a bad idea. I don't recommend. Why am I adding this option?
+lockDifficulty = false
+

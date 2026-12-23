@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 09:31",
+  "date": "2026-12-23 13:58",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -59,9 +59,9 @@
     },
     {
       "chemin": "mods/cobblemon2-maj-2.0.0.jar",
-      "sha256": "155a8666736a164f5320ef2e26a64d84d60d88126faa27b2f5357e7ca27a5868",
-      "taille": 42394,
-      "adresse": "fichiers/155a8666736a-cobblemon2-maj-2.0.0.jar",
+      "sha256": "b2ded917f38d67cc15310fe926b787244e8032ede818a739fb2136488fdeacc2",
+      "taille": 62226,
+      "adresse": "fichiers/b2ded917f38d-cobblemon2-maj-2.0.0.jar",
       "remplace": [],
       "id": "cobblemon2_maj"
     },
