@@ -41,6 +41,12 @@
     "file/CobbleTCG_ResourcePack8.zip","file/CobbleTCG_ResourcePack3-150.zip","file/CobbleTCG_ResourcePack5-160.zip"
   ],
   "pack_overrides": {
+    "file/Cobblemon-Yoshi-Kenji-v1.1.zip": {
+      "required": true
+    },
+    "file/Cobblemon2-Eternal-Floette.zip": {
+      "required": true
+    },
     "file/COBBLEVERSE RP [CF].zip": {
       "title": "\"§b§lCobblemon §e§l2.0\"",
       "description": "\"§a✔ Main Resource Pack\n§f© §cLUMY§bVERSE §f[v16-CF]\""

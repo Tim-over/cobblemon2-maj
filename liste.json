@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 23:17",
+  "date": "2026-12-24 00:18",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -26,10 +26,20 @@
       "id": ""
     },
     {
+      "chemin": "config/resourcepackoverrides.json",
+      "sha256": "a986a9526a6db9f7df4e76c2a2e681e73b41ad28a9213a81b73d0935ba1d8281",
+      "taille": 7495,
+      "adresse": "fichiers/a986a9526a6d-resourcepackoverrides.json",
+      "remplace": [
+        "config/resourcepackoverrides.json"
+      ],
+      "id": ""
+    },
+    {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
-      "sha256": "126203b7df31a08ac1d1200c8817a291e623a417a92dcf09b99ba4fc2272c48d",
-      "taille": 76598,
-      "adresse": "fichiers/126203b7df31-cobblemon2-core-2.0.0.jar",
+      "sha256": "c5bc168929ce60472f79f07c1019ad06f83a48c5d06e474953f6cd1173b738f9",
+      "taille": 76597,
+      "adresse": "fichiers/c5bc168929ce-cobblemon2-core-2.0.0.jar",
       "remplace": [],
       "id": "c2core"
     },
@@ -51,9 +61,9 @@
     },
     {
       "chemin": "mods/cobblemon2-faille-2.0.0.jar",
-      "sha256": "e40f26158c1f5834f88339321d4963a0fe8f7185d05baf70688f52b7fb95722a",
-      "taille": 160844,
-      "adresse": "fichiers/e40f26158c1f-cobblemon2-faille-2.0.0.jar",
+      "sha256": "bc7a8a0a0d3da0e529cbfc83ec3750344a1c7271a7c26c1ef34fe564a6fefe4e",
+      "taille": 172813,
+      "adresse": "fichiers/bc7a8a0a0d3d-cobblemon2-faille-2.0.0.jar",
       "remplace": [],
       "id": "c2faille"
     },
@@ -99,9 +109,9 @@
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "3bcc000e8387ede11a00e808ceb051037eb44065381c450d3fe25fe1887164c7",
-      "taille": 3085616,
-      "adresse": "fichiers/3bcc000e8387-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "7d45666c4e9e5497590b9494b15631245b6d719f7786bb610ac94c92f4094470",
+      "taille": 3100971,
+      "adresse": "fichiers/7d45666c4e9e-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     }
