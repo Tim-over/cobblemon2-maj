@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-23 14:54",
+  "date": "2026-12-23 18:31",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -91,9 +91,9 @@
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "604bc862671f68bfc63ca4c339af5852a371735829060e6ee1deb86fb53f9052",
-      "taille": 2247920,
-      "adresse": "fichiers/604bc862671f-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "9325d05a4f4f587b5d2c16b8734c30522c62f567647b0b0285109567dd5a34b9",
+      "taille": 3085592,
+      "adresse": "fichiers/9325d05a4f4f-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     }
