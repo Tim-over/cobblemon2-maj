@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 01:38",
+  "date": "2026-12-24 12:58",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -37,9 +37,9 @@
     },
     {
       "chemin": "mods/cobblemon2-chambre-2.0.0.jar",
-      "sha256": "118365f1a409c0001f9d5b4352418d55f3b0f75ec8b17aead42b77c724b9026e",
-      "taille": 127956,
-      "adresse": "fichiers/118365f1a409-cobblemon2-chambre-2.0.0.jar",
+      "sha256": "cf47c02d3b3cfbcee3eb4b082df90d73de9a3c738a59489a05b9a7811775d0a3",
+      "taille": 190504,
+      "adresse": "fichiers/cf47c02d3b3c-cobblemon2-chambre-2.0.0.jar",
       "remplace": [],
       "id": "c2chambre"
     },
@@ -69,9 +69,9 @@
     },
     {
       "chemin": "mods/cobblemon2-faille-2.0.0.jar",
-      "sha256": "89f5d75f4356e186ef0fd50cb1a67882956e6566a66fb207fba9423d8a17d8a8",
-      "taille": 176449,
-      "adresse": "fichiers/89f5d75f4356-cobblemon2-faille-2.0.0.jar",
+      "sha256": "1322b15085cc164fc35e10f56e049277fc22cb49c2ce54613c2b396950d18eb5",
+      "taille": 211505,
+      "adresse": "fichiers/1322b15085cc-cobblemon2-faille-2.0.0.jar",
       "remplace": [],
       "id": "c2faille"
     },
