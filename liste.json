@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 01:26",
+  "date": "2026-12-24 01:38",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -69,9 +69,9 @@
     },
     {
       "chemin": "mods/cobblemon2-faille-2.0.0.jar",
-      "sha256": "bc7a8a0a0d3da0e529cbfc83ec3750344a1c7271a7c26c1ef34fe564a6fefe4e",
-      "taille": 172813,
-      "adresse": "fichiers/bc7a8a0a0d3d-cobblemon2-faille-2.0.0.jar",
+      "sha256": "89f5d75f4356e186ef0fd50cb1a67882956e6566a66fb207fba9423d8a17d8a8",
+      "taille": 176449,
+      "adresse": "fichiers/89f5d75f4356-cobblemon2-faille-2.0.0.jar",
       "remplace": [],
       "id": "c2faille"
     },
