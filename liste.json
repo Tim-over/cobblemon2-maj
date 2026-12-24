@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 00:18",
+  "date": "2026-12-24 01:26",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -34,6 +34,14 @@
         "config/resourcepackoverrides.json"
       ],
       "id": ""
+    },
+    {
+      "chemin": "mods/cobblemon2-chambre-2.0.0.jar",
+      "sha256": "118365f1a409c0001f9d5b4352418d55f3b0f75ec8b17aead42b77c724b9026e",
+      "taille": 127956,
+      "adresse": "fichiers/118365f1a409-cobblemon2-chambre-2.0.0.jar",
+      "remplace": [],
+      "id": "c2chambre"
     },
     {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
