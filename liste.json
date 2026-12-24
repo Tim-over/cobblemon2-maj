@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-24 12:58",
+  "date": "2026-12-25 00:45",
   "fichiers": [
     {
       "chemin": "config/defaultoptions/servers.dat",
@@ -45,9 +45,9 @@
     },
     {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
-      "sha256": "c5bc168929ce60472f79f07c1019ad06f83a48c5d06e474953f6cd1173b738f9",
-      "taille": 76597,
-      "adresse": "fichiers/c5bc168929ce-cobblemon2-core-2.0.0.jar",
+      "sha256": "6abb86b55a6a596eebb3ff0f92a204879a565afa8dac8e9c6fddf692f4b0c52d",
+      "taille": 91147,
+      "adresse": "fichiers/6abb86b55a6a-cobblemon2-core-2.0.0.jar",
       "remplace": [],
       "id": "c2core"
     },
@@ -77,25 +77,25 @@
     },
     {
       "chemin": "mods/cobblemon2-guildes-2.0.0.jar",
-      "sha256": "762838a416421aa2edeab855c76b3997a7b08843cdb11c139697bcc24892b0ce",
-      "taille": 410325,
-      "adresse": "fichiers/762838a41642-cobblemon2-guildes-2.0.0.jar",
+      "sha256": "25841e0bbc41137447cc4271ed0581a0e1efa016f01b278fe30043e8893e779d",
+      "taille": 438000,
+      "adresse": "fichiers/25841e0bbc41-cobblemon2-guildes-2.0.0.jar",
       "remplace": [],
       "id": "c2guildes"
     },
     {
       "chemin": "mods/cobblemon2-maj-2.0.0.jar",
-      "sha256": "080d673c13c79533af8e9fd51162f2217507684138fcff863a3b9aff5011aa7f",
-      "taille": 62712,
-      "adresse": "fichiers/080d673c13c7-cobblemon2-maj-2.0.0.jar",
+      "sha256": "c8eb5dde17103ddcbc19b2349b46ce0f088a85d9d9a35f25a1fda0a10c1d1d15",
+      "taille": 62769,
+      "adresse": "fichiers/c8eb5dde1710-cobblemon2-maj-2.0.0.jar",
       "remplace": [],
       "id": "cobblemon2_maj"
     },
     {
       "chemin": "mods/cobblemon2-monde-2.0.0.jar",
-      "sha256": "210ac366c03bcb78eb87fcab06d3256c0466115d3416df6553cec433e8c276d9",
-      "taille": 233845,
-      "adresse": "fichiers/210ac366c03b-cobblemon2-monde-2.0.0.jar",
+      "sha256": "866a39739ac9dd8f469478fc556297a4a3dda4683d1062d8fa0018849598d971",
+      "taille": 233909,
+      "adresse": "fichiers/866a39739ac9-cobblemon2-monde-2.0.0.jar",
       "remplace": [],
       "id": "c2monde"
     },
@@ -117,9 +117,9 @@
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "7d45666c4e9e5497590b9494b15631245b6d719f7786bb610ac94c92f4094470",
-      "taille": 3100971,
-      "adresse": "fichiers/7d45666c4e9e-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "2f539e0b4c4c6967310acdf15d24c826f139f603fd985f6493bdf9df15081f1d",
+      "taille": 3101219,
+      "adresse": "fichiers/2f539e0b4c4c-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     }
