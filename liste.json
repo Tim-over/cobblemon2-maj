@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 18:19",
+  "date": "2026-12-25 22:42",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -47,9 +47,9 @@
     },
     {
       "chemin": "mods/cobblemon2-chambre-2.0.0.jar",
-      "sha256": "3a68b3b9c4d8fd849537d08820a6ddb26bf42fd2d271600b84bdadf2136adbd6",
-      "taille": 258500,
-      "adresse": "fichiers/3a68b3b9c4d8-cobblemon2-chambre-2.0.0.jar",
+      "sha256": "c7664e121a7da6877b9d5fc84f4302e592b6c08fd30cbc9c83bf5277b7c339c9",
+      "taille": 258502,
+      "adresse": "fichiers/c7664e121a7d-cobblemon2-chambre-2.0.0.jar",
       "remplace": [],
       "id": "c2chambre"
     },
@@ -79,9 +79,9 @@
     },
     {
       "chemin": "mods/cobblemon2-faille-2.0.0.jar",
-      "sha256": "29dd039d23abb94c3c7718c27738b5ed9483528c2ec4edf8ca6f34ec8dfc98b4",
-      "taille": 211798,
-      "adresse": "fichiers/29dd039d23ab-cobblemon2-faille-2.0.0.jar",
+      "sha256": "063fc2e6b3e0b962afafcb840f4da5234faa0221e29647209457d6e8db6060ad",
+      "taille": 212004,
+      "adresse": "fichiers/063fc2e6b3e0-cobblemon2-faille-2.0.0.jar",
       "remplace": [],
       "id": "c2faille"
     },
@@ -111,9 +111,9 @@
     },
     {
       "chemin": "mods/cobblemon2-musique-2.0.0.jar",
-      "sha256": "2df1c78ec36e2346910f9521df8c124c7f77ef941f2366c1cbbf858bc2a95787",
-      "taille": 16611,
-      "adresse": "fichiers/2df1c78ec36e-cobblemon2-musique-2.0.0.jar",
+      "sha256": "c649384b7bfc700e8d593a8ade70ab211b69aecee691e4995d018558054adb24",
+      "taille": 5735000,
+      "adresse": "fichiers/c649384b7bfc-cobblemon2-musique-2.0.0.jar",
       "remplace": [],
       "id": "c2musique"
     },
