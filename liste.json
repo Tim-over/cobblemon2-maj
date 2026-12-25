@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 17:22",
+  "date": "2026-12-25 18:19",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -47,17 +47,17 @@
     },
     {
       "chemin": "mods/cobblemon2-chambre-2.0.0.jar",
-      "sha256": "22f2b71985ab4470661181f3a7e571a09393ab0a6cc62666714b7f8a0d729bd5",
-      "taille": 196369,
-      "adresse": "fichiers/22f2b71985ab-cobblemon2-chambre-2.0.0.jar",
+      "sha256": "3a68b3b9c4d8fd849537d08820a6ddb26bf42fd2d271600b84bdadf2136adbd6",
+      "taille": 258500,
+      "adresse": "fichiers/3a68b3b9c4d8-cobblemon2-chambre-2.0.0.jar",
       "remplace": [],
       "id": "c2chambre"
     },
     {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
-      "sha256": "6abb86b55a6a596eebb3ff0f92a204879a565afa8dac8e9c6fddf692f4b0c52d",
-      "taille": 91147,
-      "adresse": "fichiers/6abb86b55a6a-cobblemon2-core-2.0.0.jar",
+      "sha256": "d7b524932f1c8a7a8fcebb344acdb9247ee87da4a2d745340593a21b913d3dbf",
+      "taille": 91467,
+      "adresse": "fichiers/d7b524932f1c-cobblemon2-core-2.0.0.jar",
       "remplace": [],
       "id": "c2core"
     },
@@ -79,17 +79,17 @@
     },
     {
       "chemin": "mods/cobblemon2-faille-2.0.0.jar",
-      "sha256": "1322b15085cc164fc35e10f56e049277fc22cb49c2ce54613c2b396950d18eb5",
-      "taille": 211505,
-      "adresse": "fichiers/1322b15085cc-cobblemon2-faille-2.0.0.jar",
+      "sha256": "29dd039d23abb94c3c7718c27738b5ed9483528c2ec4edf8ca6f34ec8dfc98b4",
+      "taille": 211798,
+      "adresse": "fichiers/29dd039d23ab-cobblemon2-faille-2.0.0.jar",
       "remplace": [],
       "id": "c2faille"
     },
     {
       "chemin": "mods/cobblemon2-guildes-2.0.0.jar",
-      "sha256": "25841e0bbc41137447cc4271ed0581a0e1efa016f01b278fe30043e8893e779d",
-      "taille": 438000,
-      "adresse": "fichiers/25841e0bbc41-cobblemon2-guildes-2.0.0.jar",
+      "sha256": "1b5456a24e82b7e4605989a9f6a9955ae92cd8d6b8db1c6aa92672225549a908",
+      "taille": 438275,
+      "adresse": "fichiers/1b5456a24e82-cobblemon2-guildes-2.0.0.jar",
       "remplace": [],
       "id": "c2guildes"
     },
@@ -127,17 +127,17 @@
     },
     {
       "chemin": "mods/cobblemon2-pnj-2.0.0.jar",
-      "sha256": "5e75d8857d3865bfeff97a90a52a62196fe9e8bbe9f250a7891de167f9fe9fb8",
-      "taille": 393957,
-      "adresse": "fichiers/5e75d8857d38-cobblemon2-pnj-2.0.0.jar",
+      "sha256": "b80986bbad353f846e145c49c0f680791009cc28f5c289ff22023476b7e77590",
+      "taille": 394444,
+      "adresse": "fichiers/b80986bbad35-cobblemon2-pnj-2.0.0.jar",
       "remplace": [],
       "id": "c2trainers"
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "2f539e0b4c4c6967310acdf15d24c826f139f603fd985f6493bdf9df15081f1d",
-      "taille": 3101219,
-      "adresse": "fichiers/2f539e0b4c4c-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "cb84851415462d5fa382aabb9b55547c7250a15861a51bdc6e1253eac7de5c4e",
+      "taille": 3102367,
+      "adresse": "fichiers/cb8485141546-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     }
