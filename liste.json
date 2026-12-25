@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-25 01:36",
+  "date": "2026-12-25 17:22",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -47,9 +47,9 @@
     },
     {
       "chemin": "mods/cobblemon2-chambre-2.0.0.jar",
-      "sha256": "cf47c02d3b3cfbcee3eb4b082df90d73de9a3c738a59489a05b9a7811775d0a3",
-      "taille": 190504,
-      "adresse": "fichiers/cf47c02d3b3c-cobblemon2-chambre-2.0.0.jar",
+      "sha256": "22f2b71985ab4470661181f3a7e571a09393ab0a6cc62666714b7f8a0d729bd5",
+      "taille": 196369,
+      "adresse": "fichiers/22f2b71985ab-cobblemon2-chambre-2.0.0.jar",
       "remplace": [],
       "id": "c2chambre"
     },
