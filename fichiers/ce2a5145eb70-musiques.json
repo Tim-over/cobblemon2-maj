@@ -1,0 +1,64 @@
+{
+  "aide": [
+    "Mets tes mp3 dans ce dossier (config/c2musique), puis écris leur nom SANS .mp3 dans une règle ci-dessous.",
+    "Les musiques du pack marchent aussi : Lake, Heartwood, Eterna, Pyre...",
+    "ou : un biome (terralith:sakura_grove), une dimension (dimension:ultra_space) ou une famille (famille:foret).",
+    "Familles : foret, plaine, montagne, desert, savane, badlands, jungle, marais, plage, riviere, ocean, taiga, froid, chaud, champignon, grotte.",
+    "jour / nuit / musiques : la liste de jour, celle de nuit, ou une seule pour tout le temps.",
+    "garder : true pour AJOUTER tes musiques à celles du pack, false pour les remplacer.",
+    "sousTerre : true si la règle doit aussi marcher dans les grottes.",
+    "La première règle qui correspond gagne. En jeu : /musique (où suis-je, qu'est-ce qui passe) et /musique recharger."
+  ],
+  "lieux": [
+    {
+      "nom": "Ultra-Espace : fonds marins et abysses",
+      "ou": ["cobbleverse_ultraspace:ultra_deep_sea", "cobbleverse_ultraspace:ultra_abyss"],
+      "musiques": ["Ship", "Sealed", "Mire", "Wormhole"],
+      "sousTerre": true
+    },
+    {
+      "nom": "Ultra-Espace : cratère, cendres et désert",
+      "ou": ["cobbleverse_ultraspace:ultra_crater", "cobbleverse_ultraspace:ultra_ashen_wastes", "cobbleverse_ultraspace:ultra_desert"],
+      "musiques": ["Reversal", "Canyon", "Area Zero", "Wormhole"],
+      "sousTerre": true
+    },
+    {
+      "nom": "Ultra-Espace : le reste",
+      "ou": ["dimension:ultra_space"],
+      "musiques": ["UltraPlant", "Wormhole", "Aether", "Area Zero"]
+    },
+    {
+      "nom": "La Faille",
+      "ou": ["dimension:c2faille"],
+      "musiques": ["Kiti", "SMVictory", "Galactic", "GalacticHQ"]
+    },
+    {
+      "nom": "Les chambres",
+      "ou": ["dimension:c2chambre"],
+      "musiques": ["Lillie", "Sycamore", "Plaza", "FRLGR"]
+    },
+    {
+      "nom": "Le Cauchemar",
+      "ou": ["dimension:nightmare"],
+      "musiques": ["Lavender", "Chateau", "Po"]
+    },
+    {
+      "nom": "Plaines de la Mort",
+      "ou": ["legendarymonuments:plains_of_death"],
+      "jour": ["Pyre", "Tower", "Dragonspiral"],
+      "nuit": ["Lavender", "Chateau", "Pyre"]
+    },
+    {
+      "nom": "Île Pinkan",
+      "ou": ["cobbletwo:pinkan_island"],
+      "jour": ["Southern", "Coastal", "Sootopolis"],
+      "nuit": ["Southern", "Cobalt", "Lake"]
+    },
+    {
+      "nom": "Broussailles et clairière",
+      "ou": ["terralith:shrubland", "terralith:hot_shrubland", "terralith:valley_clearing"],
+      "jour": ["Heartwood", "Lake", "Savanna", "Obsidian", "113", "Railway", "East", "Wild Area"],
+      "nuit": ["Heartwood", "Lake", "203", "Eterna", "Weald", "Ecruteak", "Mire", "Lillie"]
+    }
+  ]
+}
