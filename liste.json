@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26 00:19",
+  "date": "2026-12-26 18:43",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -111,9 +111,9 @@
     },
     {
       "chemin": "mods/cobblemon2-musique-2.0.0.jar",
-      "sha256": "7a0390ff1949396dcc0f057b891bbd7541d433130f670258a6fe4e81098ee32d",
-      "taille": 27675567,
-      "adresse": "fichiers/7a0390ff1949-cobblemon2-musique-2.0.0.jar",
+      "sha256": "fdbaaa8713344eee7f1c31203dbd17e4c13e54f08af34d406ce2788dfa76234d",
+      "taille": 20120617,
+      "adresse": "fichiers/fdbaaa871334-cobblemon2-musique-2.0.0.jar",
       "remplace": [],
       "id": "c2musique"
     },
