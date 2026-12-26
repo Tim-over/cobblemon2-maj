@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26 18:43",
+  "date": "2026-12-26 23:42",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -8,6 +8,34 @@
       "adresse": "fichiers/ce2a5145eb70-musiques.json",
       "remplace": [
         "mods/reactivemusic-fabric-1.3.5+1.21.1.jar"
+      ],
+      "id": ""
+    },
+    {
+      "chemin": "config/c2wiki/index.html",
+      "sha256": "f05c2922ecae59df9d09b96bed5f33384de12d4f30798b1fa39171a74d4dbbd4",
+      "taille": 1011674,
+      "adresse": "fichiers/f05c2922ecae-index.html",
+      "remplace": [],
+      "id": ""
+    },
+    {
+      "chemin": "config/defaultoptions-common.toml",
+      "sha256": "6398b3896b4ce455eb5efba02088bb4d15c7602d617eaade4bc7a5478828e124",
+      "taille": 1646,
+      "adresse": "fichiers/6398b3896b4c-defaultoptions-common.toml",
+      "remplace": [
+        "config/defaultoptions-common.toml"
+      ],
+      "id": ""
+    },
+    {
+      "chemin": "config/defaultoptions/options.txt",
+      "sha256": "63a84a11a1509126211abd43b291318acdfb5b53bc7c7e3c948429534688e34d",
+      "taille": 1712,
+      "adresse": "fichiers/63a84a11a150-options.txt",
+      "remplace": [
+        "config/defaultoptions/options.txt"
       ],
       "id": ""
     },
@@ -29,17 +57,37 @@
     },
     {
       "chemin": "config/fancymenu/customization/cobbleverse_pause_menu_curseforge.txt",
-      "sha256": "a0e473f333b4d93c20cab1375fe4c61f2b3ff375c3863126bf340a4d128dde2b",
-      "taille": 47650,
-      "adresse": "fichiers/a0e473f333b4-cobbleverse_pause_menu_curseforge.txt",
+      "sha256": "8cb1e2143c1931b0c683b2082895ed9e0631e8eb6e2c95d669b89a3c5897c373",
+      "taille": 47658,
+      "adresse": "fichiers/8cb1e2143c19-cobbleverse_pause_menu_curseforge.txt",
       "remplace": [],
       "id": ""
     },
     {
+      "chemin": "config/fancymenu/listener_instances.txt",
+      "sha256": "da004be8dbae6a0bbade8d236f15a750b8500b8af6f3767034195c4eab4b32fa",
+      "taille": 1348,
+      "adresse": "fichiers/da004be8dbae-listener_instances.txt",
+      "remplace": [
+        "config/fancymenu/listener_instances.txt"
+      ],
+      "id": ""
+    },
+    {
+      "chemin": "config/particlerain/config.json",
+      "sha256": "dfb19085c64babd2b968408919e5063a514cfffa9befe3de0361e2849075db9e",
+      "taille": 1189,
+      "adresse": "fichiers/dfb19085c64b-config.json",
+      "remplace": [
+        "config/particlerain/config.json"
+      ],
+      "id": ""
+    },
+    {
       "chemin": "config/resourcepackoverrides.json",
-      "sha256": "a986a9526a6db9f7df4e76c2a2e681e73b41ad28a9213a81b73d0935ba1d8281",
-      "taille": 7495,
-      "adresse": "fichiers/a986a9526a6d-resourcepackoverrides.json",
+      "sha256": "cd90b26d7acf21536f96090eed90fa157bda9b8abe88a30a289d4f67b0f1228b",
+      "taille": 7337,
+      "adresse": "fichiers/cd90b26d7acf-resourcepackoverrides.json",
       "remplace": [
         "config/resourcepackoverrides.json"
       ],
@@ -55,9 +103,9 @@
     },
     {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
-      "sha256": "69cabfc774028ecf0270d6dfd7283462a8c335ba0691f38d213d6bb177b7f0de",
-      "taille": 92926,
-      "adresse": "fichiers/69cabfc77402-cobblemon2-core-2.0.0.jar",
+      "sha256": "46a61be9832bcb09c828e6ff803b59f80756b5bcb7276590c0792728573cb2dc",
+      "taille": 105648,
+      "adresse": "fichiers/46a61be9832b-cobblemon2-core-2.0.0.jar",
       "remplace": [],
       "id": "c2core"
     },
@@ -71,9 +119,9 @@
     },
     {
       "chemin": "mods/cobblemon2-economie-2.0.0.jar",
-      "sha256": "8037f43e47ff4a95f710c38b2fc12b428e17b6cff8cc220c09fe64aab23bb0c1",
-      "taille": 96515,
-      "adresse": "fichiers/8037f43e47ff-cobblemon2-economie-2.0.0.jar",
+      "sha256": "5df3fe1680d75623d91aebec33dd1a14d52553ae5e324de07cb61763daa5f28f",
+      "taille": 114333,
+      "adresse": "fichiers/5df3fe1680d7-cobblemon2-economie-2.0.0.jar",
       "remplace": [],
       "id": "c2economie"
     },
@@ -103,17 +151,17 @@
     },
     {
       "chemin": "mods/cobblemon2-monde-2.0.0.jar",
-      "sha256": "866a39739ac9dd8f469478fc556297a4a3dda4683d1062d8fa0018849598d971",
-      "taille": 233909,
-      "adresse": "fichiers/866a39739ac9-cobblemon2-monde-2.0.0.jar",
+      "sha256": "abeaa3940fe405dc53947dd5d8865259c977d1d7383d427ad5d96c8a1e08c65d",
+      "taille": 234183,
+      "adresse": "fichiers/abeaa3940fe4-cobblemon2-monde-2.0.0.jar",
       "remplace": [],
       "id": "c2monde"
     },
     {
       "chemin": "mods/cobblemon2-musique-2.0.0.jar",
-      "sha256": "fdbaaa8713344eee7f1c31203dbd17e4c13e54f08af34d406ce2788dfa76234d",
-      "taille": 20120617,
-      "adresse": "fichiers/fdbaaa871334-cobblemon2-musique-2.0.0.jar",
+      "sha256": "849d4b2315aaa143917a13a52797e970b1c2894d63116215d4637ce3984d5578",
+      "taille": 38948896,
+      "adresse": "fichiers/849d4b2315aa-cobblemon2-musique-2.0.0.jar",
       "remplace": [],
       "id": "c2musique"
     },
@@ -127,19 +175,29 @@
     },
     {
       "chemin": "mods/cobblemon2-pnj-2.0.0.jar",
-      "sha256": "2bb2dacf58d028a8e4e5baa823dcaa931250b90d74b1277ffeec6eedadbd28e6",
-      "taille": 397601,
-      "adresse": "fichiers/2bb2dacf58d0-cobblemon2-pnj-2.0.0.jar",
+      "sha256": "fcd1d46526c2a376c42b9892220b68dbaa0269758f202e861749571bfb613648",
+      "taille": 397889,
+      "adresse": "fichiers/fcd1d46526c2-cobblemon2-pnj-2.0.0.jar",
       "remplace": [],
       "id": "c2trainers"
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "cb84851415462d5fa382aabb9b55547c7250a15861a51bdc6e1253eac7de5c4e",
-      "taille": 3102367,
-      "adresse": "fichiers/cb8485141546-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "668e3698f246826e0aa6ef4f344f828fef2fc7e73c86351d90a4be692013431d",
+      "taille": 3059660,
+      "adresse": "fichiers/668e3698f246-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
+    },
+    {
+      "chemin": "shaderpacks/Cobblemon 2.0 - Shaders.txt",
+      "sha256": "57353db82c484cf2e354f3aae1f4aef065eed510fe2eb18370a35133a6704c5e",
+      "taille": 1675,
+      "adresse": "fichiers/57353db82c48-Cobblemon_2.0_-_Shaders.txt",
+      "remplace": [
+        "shaderpacks/Cobblemon 2.0 - Shaders.txt"
+      ],
+      "id": ""
     }
   ],
   "supprimes": []

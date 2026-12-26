@@ -36,9 +36,7 @@
     "file/CobbleTCG_ResourcePack3.zip",
     "file/CobbleTCG_ResourcePack4.zip",
     "file/CobbleTCG_ResourcePack5.zip",
-    "file/CobbleTCG_ResourcePack6.zip",
-    "file/CobbleTCG_ResourcePack7.zip",
-    "file/CobbleTCG_ResourcePack8.zip","file/CobbleTCG_ResourcePack3-150.zip","file/CobbleTCG_ResourcePack5-160.zip"
+    "file/CobbleTCG_ResourcePack6.zip"
   ],
   "pack_overrides": {
     "file/Cobblemon-Yoshi-Kenji-v1.1.zip": {
