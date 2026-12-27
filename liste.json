@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-26 23:42",
+  "date": "2026-12-27 23:51",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -119,9 +119,9 @@
     },
     {
       "chemin": "mods/cobblemon2-economie-2.0.0.jar",
-      "sha256": "5df3fe1680d75623d91aebec33dd1a14d52553ae5e324de07cb61763daa5f28f",
-      "taille": 114333,
-      "adresse": "fichiers/5df3fe1680d7-cobblemon2-economie-2.0.0.jar",
+      "sha256": "597c372fcdbf1dfb4ddfae4c76fd220e237e38fd337e7c13aba5a0d31be3a2b3",
+      "taille": 114635,
+      "adresse": "fichiers/597c372fcdbf-cobblemon2-economie-2.0.0.jar",
       "remplace": [],
       "id": "c2economie"
     },
@@ -183,9 +183,9 @@
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "668e3698f246826e0aa6ef4f344f828fef2fc7e73c86351d90a4be692013431d",
-      "taille": 3059660,
-      "adresse": "fichiers/668e3698f246-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "d1fed601db3dc5eb026897e4870e433f78ce881772af2f36459958607c95978e",
+      "taille": 3059675,
+      "adresse": "fichiers/d1fed601db3d-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     },
