@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-27 23:51",
+  "date": "2026-12-28 22:22",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -13,9 +13,9 @@
     },
     {
       "chemin": "config/c2wiki/index.html",
-      "sha256": "f05c2922ecae59df9d09b96bed5f33384de12d4f30798b1fa39171a74d4dbbd4",
-      "taille": 1011674,
-      "adresse": "fichiers/f05c2922ecae-index.html",
+      "sha256": "76bd1ec291859f12bfa43ec404f7a04a0d81d908d2ddf831cb8391ed79c20408",
+      "taille": 1012496,
+      "adresse": "fichiers/76bd1ec29185-index.html",
       "remplace": [],
       "id": ""
     },
@@ -74,6 +74,16 @@
       "id": ""
     },
     {
+      "chemin": "config/fightorflight.json5",
+      "sha256": "5637e08fbcfe09419ba2fbf7022e5d452f355ce330eb03f75e522f7864ff4764",
+      "taille": 17138,
+      "adresse": "fichiers/5637e08fbcfe-fightorflight.json5",
+      "remplace": [
+        "config/fightorflight.json5"
+      ],
+      "id": ""
+    },
+    {
       "chemin": "config/particlerain/config.json",
       "sha256": "dfb19085c64babd2b968408919e5063a514cfffa9befe3de0361e2849075db9e",
       "taille": 1189,
@@ -90,6 +100,16 @@
       "adresse": "fichiers/cd90b26d7acf-resourcepackoverrides.json",
       "remplace": [
         "config/resourcepackoverrides.json"
+      ],
+      "id": ""
+    },
+    {
+      "chemin": "datapacks/Cobblemon2-Legendaires-DP.zip",
+      "sha256": "df5c501470f9e474bf0d365283e4ea48cf7c715371cfd71afb6d96aee1d53c7c",
+      "taille": 6116,
+      "adresse": "fichiers/df5c501470f9-Cobblemon2-Legendaires-DP.zip",
+      "remplace": [
+        "datapacks/Cobblemon2-Legendaires-DP.zip"
       ],
       "id": ""
     },
@@ -151,9 +171,9 @@
     },
     {
       "chemin": "mods/cobblemon2-monde-2.0.0.jar",
-      "sha256": "abeaa3940fe405dc53947dd5d8865259c977d1d7383d427ad5d96c8a1e08c65d",
-      "taille": 234183,
-      "adresse": "fichiers/abeaa3940fe4-cobblemon2-monde-2.0.0.jar",
+      "sha256": "3f19664953e137fd34599b4b3b3c24c918733c7a88f7efa13ed9917c942faf58",
+      "taille": 250385,
+      "adresse": "fichiers/3f19664953e1-cobblemon2-monde-2.0.0.jar",
       "remplace": [],
       "id": "c2monde"
     },
@@ -183,9 +203,9 @@
     },
     {
       "chemin": "mods/cobblemon2-soiree-2.0.0.jar",
-      "sha256": "d1fed601db3dc5eb026897e4870e433f78ce881772af2f36459958607c95978e",
-      "taille": 3059675,
-      "adresse": "fichiers/d1fed601db3d-cobblemon2-soiree-2.0.0.jar",
+      "sha256": "1e0cef036b0cdee70f6acb3e9a04f013de8fadb5b8cb950c8948940dc7f61cec",
+      "taille": 3063364,
+      "adresse": "fichiers/1e0cef036b0c-cobblemon2-soiree-2.0.0.jar",
       "remplace": [],
       "id": "c2soiree"
     },

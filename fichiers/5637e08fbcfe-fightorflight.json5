@@ -10,7 +10,7 @@
 	// Do aggro Pokemon attack their targets even if they're in the middle of a battles?
 	"do_pokemon_attack_in_battle": false,
 	// If the aggressive pokemon can be caught by Poke Ball.
-	"aggressive_pokemon_catchable": false,
+	"aggressive_pokemon_catchable": true,
 	// The minimum level a Pokemon needs to be to fight back when provoked.
 	"minimum_attack_level": 1,
 	// The minimum level a Pokemon needs to be to attack unprovoked.
