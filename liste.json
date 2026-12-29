@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-28 22:22",
+  "date": "2026-12-29 16:41",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -13,9 +13,9 @@
     },
     {
       "chemin": "config/c2wiki/index.html",
-      "sha256": "76bd1ec291859f12bfa43ec404f7a04a0d81d908d2ddf831cb8391ed79c20408",
-      "taille": 1012496,
-      "adresse": "fichiers/76bd1ec29185-index.html",
+      "sha256": "3fa1c47fd2683fb8129145c4181b6024f1f1aac2a9b8531f0aac2bd754569c10",
+      "taille": 1013122,
+      "adresse": "fichiers/3fa1c47fd268-index.html",
       "remplace": [],
       "id": ""
     },
@@ -195,9 +195,9 @@
     },
     {
       "chemin": "mods/cobblemon2-pnj-2.0.0.jar",
-      "sha256": "fcd1d46526c2a376c42b9892220b68dbaa0269758f202e861749571bfb613648",
-      "taille": 397889,
-      "adresse": "fichiers/fcd1d46526c2-cobblemon2-pnj-2.0.0.jar",
+      "sha256": "a6abaae1b06ff1e717502d39c47c5d8f76d0d0509fe02fb4cc9102ea20c3a917",
+      "taille": 1959365,
+      "adresse": "fichiers/a6abaae1b06f-cobblemon2-pnj-2.0.0.jar",
       "remplace": [],
       "id": "c2trainers"
     },
