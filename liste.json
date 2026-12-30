@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30 12:46",
+  "date": "2026-12-30 13:21",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -143,7 +143,7 @@
       "chemin": "mods/Cobblemon-Living-Skies-1.34.6-Fabric-1.21.1.jar",
       "sha256": "9fc93cfdeecfa566d07c691cf69792a27df52ea42795d18eda3b3d4c3ca2e388",
       "taille": 1247390,
-      "adresse": "fichiers/9fc93cfdeecf-Cobblemon-Living-Skies-1.34.6-Fabric-1.21.1.jar",
+      "adresse": "https://edge.forgecdn.net/files/10721/592/Cobblemon-Living-Skies-1.34.6-Fabric-1.21.1.jar",
       "remplace": [],
       "id": "cobbleskies"
     },
@@ -197,9 +197,9 @@
     },
     {
       "chemin": "mods/cobblemon2-maj-2.0.0.jar",
-      "sha256": "b0e8d600022f8f3cb3c816dac40516c42c91aa6e0687100d3338a08326ec1681",
-      "taille": 63046,
-      "adresse": "fichiers/b0e8d600022f-cobblemon2-maj-2.0.0.jar",
+      "sha256": "1e9d870d56d5419df522a4b794486251790800be1f23c964a631bb707016813f",
+      "taille": 63716,
+      "adresse": "fichiers/1e9d870d56d5-cobblemon2-maj-2.0.0.jar",
       "remplace": [],
       "id": "cobblemon2_maj"
     },
