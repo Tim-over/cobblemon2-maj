@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-30 13:21",
+  "date": "2026-12-30 14:53",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -157,9 +157,9 @@
     },
     {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
-      "sha256": "8e0a517f37485b8997d554c9c6166c9e7e12a27ff25011f2935262b520cd3b03",
-      "taille": 105741,
-      "adresse": "fichiers/8e0a517f3748-cobblemon2-core-2.0.0.jar",
+      "sha256": "c43350013986b5c70efb9a253351523bc298f48e8306aee1c1fddbb72129136d",
+      "taille": 105832,
+      "adresse": "fichiers/c43350013986-cobblemon2-core-2.0.0.jar",
       "remplace": [],
       "id": "c2core"
     },
@@ -213,9 +213,9 @@
     },
     {
       "chemin": "mods/cobblemon2-musique-2.0.0.jar",
-      "sha256": "939d03bbd687e5e6237f39a7d9fdd4d62d2607b6f48a97a52555a0a96f2d6a80",
-      "taille": 43288762,
-      "adresse": "fichiers/939d03bbd687-cobblemon2-musique-2.0.0.jar",
+      "sha256": "899fdc2698655bdbd418953a5b57afcfaf5525e4f0d854ae7586f9bf6ab1b86e",
+      "taille": 43291956,
+      "adresse": "fichiers/899fdc269865-cobblemon2-musique-2.0.0.jar",
       "remplace": [],
       "id": "c2musique"
     },
@@ -229,9 +229,9 @@
     },
     {
       "chemin": "mods/cobblemon2-pnj-2.0.0.jar",
-      "sha256": "ff0eefa57a01f14dcd10d18317cacabd55d6f719db39a2c6609820a89021fdce",
-      "taille": 3164310,
-      "adresse": "fichiers/ff0eefa57a01-cobblemon2-pnj-2.0.0.jar",
+      "sha256": "6fcfdfb07cc53e72b6e75e6e86e43c851fed04523137afe4c4da51bc2cd97c5b",
+      "taille": 3168740,
+      "adresse": "fichiers/6fcfdfb07cc5-cobblemon2-pnj-2.0.0.jar",
       "remplace": [],
       "id": "c2trainers"
     },
