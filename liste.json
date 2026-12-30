@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-29 16:41",
+  "date": "2026-12-30 01:50",
   "fichiers": [
     {
       "chemin": "config/c2musique/musiques.json",
@@ -13,9 +13,9 @@
     },
     {
       "chemin": "config/c2wiki/index.html",
-      "sha256": "3fa1c47fd2683fb8129145c4181b6024f1f1aac2a9b8531f0aac2bd754569c10",
-      "taille": 1013122,
-      "adresse": "fichiers/3fa1c47fd268-index.html",
+      "sha256": "0ad509518778c63e7c5a1e85787af5bc15d908fb9cf1b9ad1fe0154fc87d8e79",
+      "taille": 1013763,
+      "adresse": "fichiers/0ad509518778-index.html",
       "remplace": [],
       "id": ""
     },
@@ -123,9 +123,9 @@
     },
     {
       "chemin": "mods/cobblemon2-core-2.0.0.jar",
-      "sha256": "46a61be9832bcb09c828e6ff803b59f80756b5bcb7276590c0792728573cb2dc",
-      "taille": 105648,
-      "adresse": "fichiers/46a61be9832b-cobblemon2-core-2.0.0.jar",
+      "sha256": "8e0a517f37485b8997d554c9c6166c9e7e12a27ff25011f2935262b520cd3b03",
+      "taille": 105741,
+      "adresse": "fichiers/8e0a517f3748-cobblemon2-core-2.0.0.jar",
       "remplace": [],
       "id": "c2core"
     },
@@ -179,9 +179,9 @@
     },
     {
       "chemin": "mods/cobblemon2-musique-2.0.0.jar",
-      "sha256": "849d4b2315aaa143917a13a52797e970b1c2894d63116215d4637ce3984d5578",
-      "taille": 38948896,
-      "adresse": "fichiers/849d4b2315aa-cobblemon2-musique-2.0.0.jar",
+      "sha256": "f35a8cf787b51a804182b31f1c2963faba8c8e9b1dddd18cf4d137473b37a9a1",
+      "taille": 41655441,
+      "adresse": "fichiers/f35a8cf787b5-cobblemon2-musique-2.0.0.jar",
       "remplace": [],
       "id": "c2musique"
     },
@@ -195,9 +195,9 @@
     },
     {
       "chemin": "mods/cobblemon2-pnj-2.0.0.jar",
-      "sha256": "a6abaae1b06ff1e717502d39c47c5d8f76d0d0509fe02fb4cc9102ea20c3a917",
-      "taille": 1959365,
-      "adresse": "fichiers/a6abaae1b06f-cobblemon2-pnj-2.0.0.jar",
+      "sha256": "33a1b904679709ec9d579d67e8a17adfde820fc6776481779e1ee8373aab3954",
+      "taille": 3410595,
+      "adresse": "fichiers/33a1b9046797-cobblemon2-pnj-2.0.0.jar",
       "remplace": [],
       "id": "c2trainers"
     },
