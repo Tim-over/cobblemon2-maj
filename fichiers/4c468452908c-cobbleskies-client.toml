@@ -1,0 +1,764 @@
+showWelcome = false
+journalTipSeen = false
+reduceMotion = false
+# Comma-separated extra dimension IDs for personal ambient flights.
+extraSkyDimensions = ""
+# Personal ambient birds and insects. Pauses private progression.
+liteMode = false
+# Full features with simpler background motion. Ignored in Lite.
+hybridMode = true
+# Default 928, range 128 to 1024
+cloudBreachRenderDistance = 928
+# Show other players' Living Skies companions and their effects.
+showOtherCompanions = true
+# React to the species of your flying mount.
+mountReactions = true
+# Default 32, range 0 to 100
+perchIntroPercent = 32
+# Default 46, range 0 to 100
+perchLookPercent = 46
+flockConversations = true
+# Passing air rush, distant replies, travel delay, extra Doppler, glide rustles, overhead emphasis, mountain reflections and quiet intervals.
+enhancedFlightAudio = true
+# Divide larger ambient groups when flying through the middle.
+splitNearbyFlocks = true
+# Hear passing Pokémon cries on this client.
+enableCries = true
+# Chance of a flock calling when you move toward it. Zero disables approach calls.
+# Default 85, range 0 to 100
+approachCryPercent = 85
+# Three-dimensional distance for a flock to notice you.
+# Default 40, range 12 to 80
+approachCryRange = 40
+# Use original bird calls for Cobblemon 1.8.4 silent placeholders.
+useFallbackCalls = true
+# Volume before distance falloff and the Friendly Creatures slider.
+# Default 0.65, range 0.0 to 1.0
+cryVolume = 0.65
+# Additional softening above the listener. 1 halves gain at 60 blocks above you. 0 keeps distance falloff alone.
+# Default 1.0, range 0.0 to 3.0
+cryHeightFalloff = 1.0
+# Full model distance from the camera in blocks. A 32-block blend follows. Zoom can extend this.
+# Default 256, range 16 to 2048
+flockDetailDistance = 256
+# Full model distance from the camera in blocks. A 32-block blend follows. Zoom can extend this.
+# Default 256, range 16 to 2048
+rareDetailDistance = 256
+# Full model distance from the camera in blocks. A 32-block blend follows. Zoom can extend this.
+# Default 256, range 16 to 2048
+legendaryDetailDistance = 256
+# Total visible Pokémon including silhouettes. Close birds and airship visitors have priority.
+# Default 96, range 1 to 256
+maxVisiblePokemon = 96
+# Small pitch shift on approach and departure.
+enableDoppler = true
+# Give individuals slightly different pitches and volumes.
+varyCryPitch = true
+# Soften calls under cover.
+muffleIndoors = true
+# Soften calls during local rain.
+dampenInRain = true
+# Allow overlapping calls during migrations.
+migrationChorus = true
+# A quiet delayed repeat for rare and legendary calls outdoors.
+rareEcho = true
+# Positional wingbeats independent of cries. Uses Friendly Creatures.
+enableWingSounds = true
+# Default 0.35, range 0.0 to 1.0
+wingSoundVolume = 0.35
+# Wingbeat gain for the smaller flock members. 0 mutes followers, 1 restores the original mix.
+# Default 0.24, range 0.0 to 1.0
+flockFollowerWingVolume = 0.24
+# Maximum audible distance in blocks. Zero silences this group.
+# Default 50, range 0 to 160
+wingSoundDistance = 50
+# Maximum audible distance in blocks. Zero silences this group.
+# Default 65, range 0 to 160
+largeWingSoundDistance = 65
+# Maximum audible distance in blocks. Zero silences this group.
+# Default 80, range 0 to 160
+legendaryWingSoundDistance = 80
+# Global cap on overlapping wing clips. Zero mutes them.
+# Default 2, range 0 to 2
+maxWingSoundSources = 2
+varyWingSounds = true
+wingDoppler = true
+muffleWingsIndoors = true
+dampenWingsInRain = true
+migrationWingChorus = true
+speciesWingSounds = true
+# Default 48, range 24 to 128
+individualRadius = 48
+# Default 128, range 64 to 256
+simplifiedRadius = 128
+# Default 256, range 128 to 512
+formationRadius = 256
+# Default 200, range 0 to 200
+massMigrationLimit = 200
+adaptiveQuality = true
+# Default 60, range 20 to 240
+adaptiveTargetFPS = 60
+# Hard cap on animated members. Remaining birds use silhouettes.
+# Default 32, range 1 to 128
+maxDetailedModels = 32
+# Maximum visible background birds within the total. Close birds and companions can use the entire total.
+# Default 96, range 0 to 256
+maxBackgroundPokemon = 96
+# Animated models beyond 96 blocks within the model limit. Set to zero for distant silhouettes.
+# Default 32, range 0 to 128
+maxBackgroundModels = 32
+# BALANCED uses the individual distances and cap below or above. PERFORMANCE and ULTRA override them temporarily.
+# Allowed values [BALANCED, PERFORMANCE, ULTRA]
+performancePreset = "BALANCED"
+
+# Used only on multiplayer servers without Cobblemon: Living Skies. Never sent to the server.
+[localFlights]
+# One-time conversion of display and horizon defaults.
+budgetLayout = "split-v3"
+# Nearby flight slots. Each wave of an ordinary event needs one slot.
+# Default 8, range 1 to 16
+maxNearbyFlights = 8
+# Percent of eligible long migrations where another adult relieves the lead.
+# Default 62, range 0 to 100
+leadRotationPercent = 62
+# Percent of eligible mixed-age flocks showing parent and juvenile behavior.
+# Default 30, range 0 to 100
+familyFlightPercent = 30
+# Percent of remaining eligible crossings with a brief pair interaction.
+# Default 32, range 0 to 100
+pairFlightPercent = 32
+# Default 38, range 0 to 100
+naturalRoutePercent = 38
+cinematicVariants = true
+# Extra responses to changing weather, including woodland flights as storms arrive and clear.
+weatherReactions = true
+# Average daylight seconds between beach flock opportunities, with one third variation either way. Zero disables.
+# Default 45, range 0 to 3600
+beachSeconds = 45
+# Default 320, range 64 to 512
+cloudBreachMinDistance = 320
+# Default 480, range 64 to 512
+cloudBreachMaxDistance = 480
+# Default 120, range 10 to 178
+cloudBreachForwardAngle = 120
+# Default 260, range 160 to 768
+cloudBreachRouteLength = 260
+# Default 26, range 8 to 120
+cloudBreachCruiseSeconds = 26
+# Default 32, range 12 to 128
+cloudBreachAltitude = 32
+# Mean seconds between wild perch or outdoor moth opportunities. Zero disables.
+# Default 95, range 0 to 86400
+habitatSeconds = 95
+# Mean suitable forest seconds between distant disturbances. Zero disables.
+# Default 3600, range 0 to 86400
+forestDisturbanceSeconds = 3600
+enableDistantEvents = true
+# Default 30, range 10 to 3600
+distantMinSeconds = 30
+# Default 60, range 10 to 3600
+distantMaxSeconds = 60
+# Default 5, range 1 to 8
+maxDistantEvents = 5
+# Default 128, range 1 to 256
+maxDistantPokemon = 128
+# Mean time in seconds between wind moments, plus or minus one third. Zero disables natural wind moments.
+# Default 900, range 0 to 86400
+windMomentSeconds = 900
+# Average wait for a cinematic distant event, in seconds (+/-25%). The next eligible distant roll can use it. Zero disables natural cinematic sightings.
+# Default 3600, range 0 to 86400
+cinematicSeconds = 3600
+# Minimum height of an insect cluster above terrain. Reversed bounds are sorted.
+# Default 6, range 3 to 64
+bugMinHeight = 6
+# Maximum ordinary cluster height. Loaded terrain can lift a route for clearance.
+# Default 18, range 3 to 96
+bugMaxHeight = 18
+# Mean delay between swarm opportunities. Zero disables natural swarms.
+# Default 140, range 0 to 86400
+bugSwarmSeconds = 140
+# One-time conversion of the original swarm size defaults.
+bugSwarmLayout = "open"
+# Default 19, range 8 to 48
+bugSwarmMinSize = 19
+# Default 29, range 8 to 48
+bugSwarmMaxSize = 29
+# Approach radius in blocks. Fast approaches trigger earlier.
+# Default 42, range 12 to 96
+bugScatterDistance = 42
+# Chance per eligible second of fast mounted flight to disturb birds in treetops ahead.
+# Default 42, range 0 to 100
+mountFlushPercent = 42
+# Seconds between small mounted disturbances.
+# Default 5, range 3 to 3600
+mountFlushCooldownSeconds = 5
+regionalEvents = true
+regionalSchedules = true
+# Default 100, range 0 to 250
+density_open = 100
+# Default 120, range 0 to 250
+density_wood = 120
+# Default 145, range 0 to 250
+density_canopy = 145
+# Default 75, range 0 to 250
+density_ridge = 75
+# Default 45, range 0 to 250
+density_sand = 45
+# Default 65, range 0 to 250
+density_sea = 65
+# Default 85, range 0 to 250
+density_marsh = 85
+# Default 55, range 0 to 250
+density_snow = 55
+# Default 75, range 0 to 250
+density_canyon = 75
+# Default 135, range 0 to 250
+density_bloom = 135
+# Default 130, range 0 to 250
+density_shore = 130
+# Default 95, range 0 to 250
+density_grass = 95
+# Default 30, range 0 to 250
+density_ice = 30
+# Default 105, range 0 to 250
+density_dark = 105
+# Default 105, range 0 to 250
+density_stream = 105
+# Default 130, range 0 to 250
+density_isle = 130
+# Default 55, range 0 to 250
+density_alpine = 55
+# Default 60, range 0 to 250
+density_lava = 60
+# Default 115, range 0 to 250
+density_prairie = 115
+# Default 100, range 0 to 250
+density_other = 100
+# Percent of ordinary daytime forest flocks that try to depart from distant loaded treetops, independent of Roost Takeoff.
+# Default 75, range 0 to 100
+forestDeparturePercent = 75
+# Chance for a rare daytime flight to rise from a cliff or dune when loaded terrain permits.
+# Default 24, range 0 to 100
+terrainLaunchPercent = 24
+# Different flocks of an evolution line needed to fly together. Zero skips the reputation requirement.
+# Default 8, range 0 to 100
+flockTrustEncounters = 8
+# Seconds flying alongside a flock before it joins your mount. Zero disables joining.
+# Default 6, range 0 to 60
+flockJoinSeconds = 6
+# Seconds between independent roost rolls while moving. Zero disables natural takeoffs.
+# Default 5, range 0 to 3600
+roostCheckSeconds = 5
+# Maximum player height above loaded ground or canopy for takeoffs.
+# Default 20, range 1 to 64
+roostMaxHeight = 20
+# Base interval in outdoor seconds, adjusted for weather and time. Zero disables natural flocks.
+# Default 60, range 0 to 36000
+flockSeconds = 60
+# Mean outdoor seconds between rare and legendary flights. Zero disables both kinds.
+# Default 600, range 0 to 86400
+soloSeconds = 600
+# Percent of rare and legendary flights that are legendary.
+# Default 10, range 0 to 100
+legendaryPercent = 10
+# Maximum flock size. Minimum size is four.
+# Default 9, range 4 to 16
+maxFlockSize = 9
+# Allow natural large migrations near sunrise and sunset. The preview command remains available.
+enableMigrations = true
+# Percent of eligible dawn and dusk flocks that become large migrations. Zero disables natural migrations.
+# Default 18, range 0 to 100
+migrationPercent = 18
+# Lower end of the migration size range. Reversed bounds are sorted.
+# Default 10, range 4 to 16
+migrationMinSize = 10
+# Upper end of the migration size range, independent of maxFlockSize.
+# Default 16, range 4 to 16
+migrationMaxSize = 16
+# Percent of eligible rare flights with companions. Zero keeps all rare flights solitary.
+# Default 18, range 0 to 100
+rareCompanionPercent = 18
+# Percent of crossings that take the lower route when terrain allows.
+# Default 30, range 0 to 100
+lowPassPercent = 30
+# Allow ambient Pokémon calls, including previews.
+enableCries = true
+# Percentage of natural flocks that call.
+# Default 50, range 0 to 100
+flockCryPercent = 50
+# Percentage of natural rare and legendary flights that call.
+# Default 80, range 0 to 100
+soloCryPercent = 80
+# Percentage of calling flocks that also have a reply.
+# Default 30, range 0 to 100
+replyPercent = 30
+# Percentage of three-stage families led by the final evolution.
+# Default 25, range 0 to 100
+finalLeaderPercent = 25
+# Minimum flock center height above the player, in blocks.
+# Default 25, range 20 to 45
+flockHeight = 25
+# Maximum additional blocks above flockHeight for upper flock routes.
+# Default 30, range 10 to 40
+flockHeightRange = 30
+# Percent of configured Ride Along, Aerial Race and Mount Greeting chances. 100 restores original rates.
+# Default 33, range 0 to 100
+riderEventFrequencyPercent = 33
+# Additional altitude for rare flyers above the ordinary lane.
+# Default 20, range 12 to 30
+rareExtraHeight = 20
+# Additional altitude for legendaries above the rare lane.
+# Default 15, range 12 to 30
+legendaryExtraHeight = 15
+# Total horizontal route length in blocks, split equally before and after the crossing. Route length does not set cruise speed.
+# Default 400, range 160 to 2048
+flockDistance = 400
+# Total horizontal route length in blocks, split equally before and after the crossing. Route length does not set cruise speed.
+# Default 600, range 160 to 2048
+rareDistance = 600
+# Total horizontal route length in blocks, split equally before and after the crossing. Route length does not set cruise speed.
+# Default 800, range 160 to 2048
+legendaryDistance = 800
+# Enable rare natural sequences. Commands bypass these chances and the cooldown.
+enableRareEvents = true
+# Minimum seconds between general events. Regional and rider encounters use their own timers.
+# Default 1200, range 0 to 86400
+eventCooldownSeconds = 1200
+# Seconds between event wave midpoints. Waves follow a common course.
+# Default 22, range 15 to 60
+eventSpacingSeconds = 22
+# Minimum seconds alongside after approach, before banking away.
+# Default 20, range 5 to 180
+rideAlongMinSeconds = 20
+# Maximum seconds alongside. Reversed bounds are sorted.
+# Default 35, range 5 to 180
+rideAlongMaxSeconds = 35
+# Percentage of aerial duels ending in a draw. Otherwise either flyer can concede.
+# Default 20, range 0 to 100
+aerialDuelDrawPercent = 20
+# Chance per ordinary dusk flock to settle on loaded water or in the canopy. Zero disables.
+# Default 22, range 0 to 100
+duskLandingPercent = 22
+# Chance of species maneuvers during ordinary crossings.
+# Default 24, range 0 to 100
+playfulPercent = 24
+enableMountInteractions = true
+enableLegendaryPresence = true
+# Allow cinematic sequences, including rare horizon moments, to occur naturally.
+enableCinematicEvents = true
+# Default 8, range 0 to 100
+insectPercent = 8
+# Default 10, range 0 to 100
+floatingPercent = 10
+# Default 12, range 0 to 100
+migrationVisitorPercent = 12
+# Default 28, range 0 to 100
+foragingPercent = 28
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+predator_pursuitCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+coastal_feedingCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+dragon_convoyCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+midnight_swarmCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+storm_escapeCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+golden_hourCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+legendary_encounterCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 300, range 0 to 86400
+ride_alongCooldownSeconds = 300
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+flock_splitCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+curious_visitorCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+aerial_duelCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+roost_takeoffCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+flock_reunionCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+playful_flightCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+mount_greetingCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+aerial_raceCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+legendary_presenceCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+sky_stampedeCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+dragon_gatheringCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+migration_crossingCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+legendary_duelCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+storm_heraldCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+dune_ridersCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+canyon_chaseCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+canopy_burstCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+summit_challengeCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+frozen_passageCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+murder_of_murkrowCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+butterfly_bloomCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+mantine_breachCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+river_runCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+night_watchCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+grassland_stampedeCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+island_paradeCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+blizzards_eyeCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+lightning_riderCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+ember_trailCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+guardian_of_the_deepCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+after_the_rainCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+dragon_danceCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+the_long_journeyCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+battle_for_the_summitCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+moonlit_processionCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+the_returning_championCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 7200, range 0 to 86400
+guardians_escortCooldownSeconds = 7200
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 600, range 0 to 86400
+cloud_breachCooldownSeconds = 600
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 270, range 0 to 86400
+horizon_migrationCooldownSeconds = 270
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+cloud_skimmingCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+distant_hunting_diveCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 120, range 0 to 86400
+cloud_sea_emergenceCooldownSeconds = 120
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 120, range 0 to 86400
+distant_murmurationCooldownSeconds = 120
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+stormwallCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+solar_crossingCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+above_the_stormCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+the_long_descentCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+mountain_giantsCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+the_last_stragglerCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+moon_crossingCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 1800, range 0 to 86400
+cloudfallCooldownSeconds = 1800
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 0, range 0 to 86400
+beach_flockCooldownSeconds = 0
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 360, range 0 to 86400
+thermal_soaringCooldownSeconds = 360
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+wind_highwayCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+solitary_gliderCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 180, range 0 to 86400
+changing_currentCooldownSeconds = 180
+# Minimum time before the same natural event can repeat, in seconds.
+# Default 0, range 0 to 86400
+bug_swarmCooldownSeconds = 0
+# Percent per eligible Great Migration opportunity. Zero disables natural occurrences.
+# Default 4, range 0 to 100
+great_migrationPercent = 4
+# Percent per eligible Evening Exodus opportunity. Zero disables natural occurrences.
+# Default 5, range 0 to 100
+evening_exodusPercent = 5
+# Percent per eligible Storm Front opportunity. Zero disables natural occurrences.
+# Default 12, range 0 to 100
+storm_frontPercent = 12
+# Percent per eligible Ocean Crossing opportunity. Zero disables natural occurrences.
+# Default 3, range 0 to 100
+ocean_crossingPercent = 3
+# Percent per eligible Dragon Passage opportunity. Zero disables natural occurrences.
+# Default 8, range 0 to 100
+dragon_passagePercent = 8
+# Percent per eligible Legendary Wake opportunity. Zero disables natural occurrences.
+# Default 18, range 0 to 100
+legendary_wakePercent = 18
+# Percent per eligible Predator Pursuit opportunity. Zero disables natural occurrences.
+# Default 2, range 0 to 100
+predator_pursuitPercent = 2
+# Percent per eligible Coastal Feeding opportunity. Zero disables natural occurrences.
+# Default 5, range 0 to 100
+coastal_feedingPercent = 5
+# Percent per eligible Dragon Convoy opportunity. Zero disables natural occurrences.
+# Default 6, range 0 to 100
+dragon_convoyPercent = 6
+# Percent per eligible Midnight Swarm opportunity. Zero disables natural occurrences.
+# Default 5, range 0 to 100
+midnight_swarmPercent = 5
+# Percent per eligible Storm Escape opportunity. Zero disables natural occurrences.
+# Default 8, range 0 to 100
+storm_escapePercent = 8
+# Percent per eligible Golden Hour opportunity. Zero disables natural occurrences.
+# Default 6, range 0 to 100
+golden_hourPercent = 6
+# Percent per eligible Legendary Encounter opportunity. Zero disables natural occurrences.
+# Default 2, range 0 to 100
+legendary_encounterPercent = 2
+# Percent per eligible Ride Along opportunity. Zero disables natural occurrences.
+# Default 18, range 0 to 100
+ride_alongPercent = 18
+# Percent per eligible Flock Split opportunity. Zero disables natural occurrences.
+# Default 12, range 0 to 100
+flock_splitPercent = 12
+# Percent per eligible Curious Visitor opportunity. Zero disables natural occurrences.
+# Default 10, range 0 to 100
+curious_visitorPercent = 10
+# Percent per eligible Aerial Duel opportunity. Zero disables natural occurrences.
+# Default 8, range 0 to 100
+aerial_duelPercent = 8
+# Percent per eligible Roost Takeoff opportunity. Zero disables natural occurrences.
+# Default 12, range 0 to 100
+roost_takeoffPercent = 12
+# Percent per eligible Flock Reunion opportunity. Zero disables natural occurrences.
+# Default 5, range 0 to 100
+flock_reunionPercent = 5
+# Percent per eligible Playful Flight opportunity. Zero disables natural occurrences.
+# Default 8, range 0 to 100
+playful_flightPercent = 8
+# Percent per eligible Mount Greeting opportunity. Zero disables natural occurrences.
+# Default 15, range 0 to 100
+mount_greetingPercent = 15
+# Percent per eligible Aerial Race opportunity. Zero disables natural occurrences.
+# Default 9, range 0 to 100
+aerial_racePercent = 9
+# Percent per eligible Legendary Presence opportunity. Zero disables natural occurrences.
+# Default 15, range 0 to 100
+legendary_presencePercent = 15
+# Percent per eligible Sky Stampede opportunity. Zero disables natural occurrences.
+# Default 1, range 0 to 100
+sky_stampedePercent = 1
+# Percent per eligible Dragon Gathering opportunity. Zero disables natural occurrences.
+# Default 2, range 0 to 100
+dragon_gatheringPercent = 2
+# Percent per eligible Migration Crossing opportunity. Zero disables natural occurrences.
+# Default 2, range 0 to 100
+migration_crossingPercent = 2
+# Percent per eligible Legendary Duel opportunity. Zero disables natural occurrences.
+# Default 3, range 0 to 100
+legendary_duelPercent = 3
+# Percent per eligible Storm Herald opportunity. Zero disables natural occurrences.
+# Default 18, range 0 to 100
+storm_heraldPercent = 18
+# Percent per eligible Dune Riders opportunity. Zero disables natural occurrences.
+# Default 19, range 0 to 100
+dune_ridersPercent = 19
+# Percent per eligible Canyon Chase opportunity. Zero disables natural occurrences.
+# Default 7, range 0 to 100
+canyon_chasePercent = 7
+# Percent per eligible Canopy Burst opportunity. Zero disables natural occurrences.
+# Default 8, range 0 to 100
+canopy_burstPercent = 8
+# Percent per eligible Summit Challenge opportunity. Zero disables natural occurrences.
+# Default 15, range 0 to 100
+summit_challengePercent = 15
+# Percent per eligible Frozen Passage opportunity. Zero disables natural occurrences.
+# Default 23, range 0 to 100
+frozen_passagePercent = 23
+# Percent per eligible Murder of Murkrow opportunity. Zero disables natural occurrences.
+# Default 9, range 0 to 100
+murder_of_murkrowPercent = 9
+# Percent per eligible Butterfly Bloom opportunity. Zero disables natural occurrences.
+# Default 14, range 0 to 100
+butterfly_bloomPercent = 14
+# Percent per eligible Mantine Breach opportunity. Zero disables natural occurrences.
+# Default 18, range 0 to 100
+mantine_breachPercent = 18
+# Percent per eligible River Run opportunity. Zero disables natural occurrences.
+# Default 10, range 0 to 100
+river_runPercent = 10
+# Percent per eligible Night Watch opportunity. Zero disables natural occurrences.
+# Default 22, range 0 to 100
+night_watchPercent = 22
+# Percent per eligible Grassland Stampede opportunity. Zero disables natural occurrences.
+# Default 6, range 0 to 100
+grassland_stampedePercent = 6
+# Percent per eligible Island Parade opportunity. Zero disables natural occurrences.
+# Default 9, range 0 to 100
+island_paradePercent = 9
+# Percent per eligible Blizzard’s Eye opportunity. Zero disables natural occurrences.
+# Default 42, range 0 to 100
+blizzards_eyePercent = 42
+# Percent per eligible Lightning Rider opportunity. Zero disables natural occurrences.
+# Default 36, range 0 to 100
+lightning_riderPercent = 36
+# Percent per eligible Ember Trail opportunity. Zero disables natural occurrences.
+# Default 42, range 0 to 100
+ember_trailPercent = 42
+# Percent per eligible Guardian of the Deep opportunity. Zero disables natural occurrences.
+# Default 42, range 0 to 100
+guardian_of_the_deepPercent = 42
+# Percent per eligible After the Rain opportunity. Zero disables natural occurrences.
+# Default 55, range 0 to 100
+after_the_rainPercent = 55
+# Percent per eligible Dragon Dance opportunity. Zero disables natural occurrences.
+# Default 4, range 0 to 100
+dragon_dancePercent = 4
+# Percent per eligible The Long Journey opportunity. Zero disables natural occurrences.
+# Default 2, range 0 to 100
+the_long_journeyPercent = 2
+# Percent per eligible Battle for the Summit opportunity. Zero disables natural occurrences.
+# Default 4, range 0 to 100
+battle_for_the_summitPercent = 4
+# Percent per eligible Moonlit Procession opportunity. Zero disables natural occurrences.
+# Default 12, range 0 to 100
+moonlit_processionPercent = 12
+# Percent per eligible The Returning Champion opportunity. Zero disables natural occurrences.
+# Default 2, range 0 to 100
+the_returning_championPercent = 2
+# Percent per eligible Guardian’s Escort opportunity. Zero disables natural occurrences.
+# Default 7, range 0 to 100
+guardians_escortPercent = 7
+# Percent per eligible Cloud Breach opportunity. Zero disables natural occurrences.
+# Default 30, range 0 to 100
+cloud_breachPercent = 30
+# Percent per eligible Horizon Migration opportunity. Zero disables natural occurrences.
+# Default 70, range 0 to 100
+horizon_migrationPercent = 70
+# Percent per eligible Cloud Skimming opportunity. Zero disables natural occurrences.
+# Default 90, range 0 to 100
+cloud_skimmingPercent = 90
+# Percent per eligible Distant Hunting Dive opportunity. Zero disables natural occurrences.
+# Default 80, range 0 to 100
+distant_hunting_divePercent = 80
+# Percent per eligible Cloud Sea Emergence opportunity. Zero disables natural occurrences.
+# Default 85, range 0 to 100
+cloud_sea_emergencePercent = 85
+# Percent per eligible Distant Murmuration opportunity. Zero disables natural occurrences.
+# Default 75, range 0 to 100
+distant_murmurationPercent = 75
+# Percent per eligible Stormwall opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+stormwallPercent = 100
+# Percent per eligible Solar Crossing opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+solar_crossingPercent = 100
+# Percent per eligible Above the Storm opportunity. Zero disables natural occurrences.
+# Default 95, range 0 to 100
+above_the_stormPercent = 95
+# Percent per eligible The Long Descent opportunity. Zero disables natural occurrences.
+# Default 65, range 0 to 100
+the_long_descentPercent = 65
+# Percent per eligible Mountain Giants opportunity. Zero disables natural occurrences.
+# Default 90, range 0 to 100
+mountain_giantsPercent = 90
+# Percent per eligible The Last Straggler opportunity. Zero disables natural occurrences.
+# Default 60, range 0 to 100
+the_last_stragglerPercent = 60
+# Percent per eligible Moon Crossing opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+moon_crossingPercent = 100
+# Percent per eligible Cloudfall opportunity. Zero disables natural occurrences.
+# Default 80, range 0 to 100
+cloudfallPercent = 80
+# Percent per eligible Beach Flock opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+beach_flockPercent = 100
+# Percent per eligible Thermal Soaring opportunity. Zero disables natural occurrences.
+# Default 65, range 0 to 100
+thermal_soaringPercent = 65
+# Percent per eligible Wind Highway opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+wind_highwayPercent = 100
+# Percent per eligible Solitary Glider opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+solitary_gliderPercent = 100
+# Percent per eligible Changing Current opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+changing_currentPercent = 100
+# Percent per eligible Bug Swarm opportunity. Zero disables natural occurrences.
+# Default 100, range 0 to 100
+bug_swarmPercent = 100

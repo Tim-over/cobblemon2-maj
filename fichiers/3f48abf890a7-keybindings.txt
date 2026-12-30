@@ -129,3 +129,4 @@ key_key.mute_microphone:key.keyboard.f10
 key_key.disable_voice_chat:key.keyboard.f12
 key_key.hide_icons:key.keyboard.unknown
 key_key.c2trainers.journal:key.keyboard.j
+key_key.cobbleskies.journal:key.keyboard.f4
